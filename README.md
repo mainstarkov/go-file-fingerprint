@@ -11,3 +11,13 @@ go run . README.md
 ## Как проверить
 
 У README появится строка из 64 шестнадцатеричных символов.
+
+## Демо и адрес запуска
+
+[Открыть GitHub Pages](https://mainstarkov.github.io/go-file-fingerprint/).
+
+Терминальная утилита, HTTP-порт не требуется.
+
+```sh
+go run . README.md
+```
