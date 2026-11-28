@@ -1,5 +1,7 @@
 # File Fingerprint
 
+**[Попробовать демо](https://mainstarkov.github.io/portfolio/play/?project=go-file-fingerprint)**
+
 Вычисляет SHA-256 файла и сверяет контрольную сумму с ожидаемой. Подходит для проверки скачанных архивов и сверки копий.
 
 [Открыть демо](https://mainstarkov.github.io/go-file-fingerprint/)
